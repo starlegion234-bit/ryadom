@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Рядом — кулон с кнопкой SOS и домашний шлюз на радиоканале LoRa</title>
+<meta name="description" content="«Рядом»: кулон с кнопкой SOS и домашний шлюз на радиоканале LoRa. Без SIM-карты в кулоне и без абонплаты за связь. Проект на стадии прототипа, ищем пилотные площадки.">
+<meta name="theme-color" content="#F4F6FA">
+<meta property="og:title" content="Рядом — кулон с кнопкой SOS для пожилых">
+<meta property="og:description" content="Кулон и домашний шлюз на радиоканале LoRa: без SIM-карты в кулоне и без абонплаты за связь. Ищем пилотные площадки.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/config.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#top">К содержимому</a>
+
+<div class="header-wrap">
+  <header class="wrap top">
+    <button type="button" class="brand" data-go="overview" aria-label="Рядом, на главную вкладку">
+      <span class="brand-dot" aria-hidden="true"></span>Рядом
+    </button>
+    <div class="tablist-scroller">
+      <div class="tablist" role="tablist" aria-label="Разделы сайта">
+        <button type="button" class="tab-btn" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-tab="overview">Обзор</button>
+        <button type="button" class="tab-btn" role="tab" id="tab-how" aria-controls="panel-how" aria-selected="false" tabindex="-1" data-tab="how">Как работает</button>
+        <button type="button" class="tab-btn" role="tab" id="tab-for-whom" aria-controls="panel-for-whom" aria-selected="false" tabindex="-1" data-tab="for-whom">Кому подходит</button>
+        <button type="button" class="tab-btn" role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="false" tabindex="-1" data-tab="compare">Сравнение</button>
+        <button type="button" class="tab-btn" role="tab" id="tab-status" aria-controls="panel-status" aria-selected="false" tabindex="-1" data-tab="status">Статус</button>
+        <button type="button" class="tab-btn tab-cta" role="tab" id="tab-contacts" aria-controls="panel-contacts" aria-selected="false" tabindex="-1" data-tab="contacts">Заявка и контакты</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- ВКЛАДКА 1: ОБЗОР -->
+<section class="tab-panel active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="fly" style="--i:0">
+        <span class="eyebrow">LoRa-система экстренного вызова</span>
+        <h1>Кулон, который сообщает близким, что пожилому человеку нужна помощь</h1>
+        <p class="sub">«Рядом» — кулон с кнопкой SOS и домашний шлюз. Они связываются по радиоканалу LoRa: SIM-карта кулону не нужна, абонплаты за связь нет.</p>
+      </div>
+      <div class="actions fly" style="--i:1">
+        <button type="button" class="btn btn-main" data-go="contacts">Оставить заявку на пилот или предзаказ</button>
+        <button type="button" class="btn btn-alt" data-go="how">Как устроена связь</button>
+      </div>
+      <p class="fine fly" style="--i:2">Предзаказ без оплаты: комплект на стадии прототипа и пилотных испытаний.</p>
+      <ul class="facts fly" style="--i:3">
+        <li><b>0 ₽</b><span>абонплаты за связь</span></li>
+        <li><b>~3 500 ₽</b><span>целевая цена комплекта</span></li>
+        <li><b>LoRa + ACK</b><span>гарантированная доставка</span></li>
+      </ul>
+    </div>
+
+    <figure class="shot fly" style="--i:2">
+      <div class="frame">
+        <svg class="hero-art" viewBox="0 0 600 400" role="img" aria-label="Концепт: кулон с кнопкой SOS передаёт сигнал по радио на домашний шлюз в розетке, шлюз отправляет сообщение близким">
+          <ellipse cx="300" cy="352" rx="250" ry="14" fill="#172033" opacity="0.06"/>
+
+          <!-- Шнурок и кулон -->
+          <path d="M120 -10 C 118 70, 182 70, 180 128" fill="none" stroke="#172033" stroke-width="4" stroke-linecap="round"/>
+          <rect x="140" y="128" width="80" height="140" rx="38" fill="#fff" stroke="#172033" stroke-width="4"/>
+          <circle cx="180" cy="162" r="5" fill="#047857"/>
+          <circle class="btn-glow" cx="180" cy="215" r="30" fill="#C8452F"/>
+          <circle cx="180" cy="215" r="28" fill="#C8452F"/>
+          <circle cx="180" cy="215" r="28" fill="none" stroke="#A93823" stroke-width="3"/>
+          <text x="180" y="221" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" font-family="Segoe UI, system-ui, sans-serif">SOS</text>
+
+          <!-- Радиоволны LoRa -->
+          <g fill="none" stroke="#2C5EAD" stroke-width="5" stroke-linecap="round">
+            <path class="wave wave-1" d="M268 182 A40 40 0 0 1 268 228"/>
+            <path class="wave wave-2" d="M292 165 A70 70 0 0 1 292 245"/>
+            <path class="wave wave-3" d="M317 148 A100 100 0 0 1 317 262"/>
+          </g>
+
+          <!-- Домашний шлюз в розетке -->
+          <rect x="414" y="268" width="9" height="30" rx="3" fill="#566074"/>
+          <rect x="468" y="268" width="9" height="30" rx="3" fill="#566074"/>
+          <rect x="385" y="140" width="120" height="136" rx="24" fill="#fff" stroke="#172033" stroke-width="4"/>
+          <g fill="none" stroke="#2C5EAD" stroke-width="4" stroke-linecap="round">
+            <path d="M425 190 a28 28 0 0 1 40 0"/>
+            <path d="M434 201 a15 15 0 0 1 22 0"/>
+          </g>
+          <circle cx="445" cy="214" r="4" fill="#2C5EAD"/>
+          <circle cx="425" cy="250" r="5" fill="#047857"/>
+          <circle cx="445" cy="250" r="5" fill="#047857"/>
+          <circle cx="465" cy="250" r="5" fill="#DDE3EE"/>
+
+          <!-- Сообщение близким -->
+          <g>
+            <rect x="410" y="48" width="160" height="54" rx="16" fill="#FBEFEA" stroke="#C8452F" stroke-width="2.5"/>
+            <path d="M440 102 l-8 14 l24 -14" fill="#FBEFEA" stroke="#C8452F" stroke-width="2.5" stroke-linejoin="round"/>
+            <rect x="436" y="99" width="22" height="6" fill="#FBEFEA"/>
+            <circle cx="436" cy="75" r="7" fill="#C8452F"/>
+            <text x="452" y="80" font-size="15" font-weight="700" fill="#A93823" font-family="Segoe UI, system-ui, sans-serif">Нужна помощь</text>
+          </g>
+          <path d="M445 140 L445 118" stroke="#C8452F" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round" fill="none"/>
+        </svg>
+        <div class="float-pill" aria-hidden="true">
+          <span class="static-dot"></span>
+          <span>Канал LoRa • Без SIM-карты</span>
+        </div>
+      </div>
+      <figcaption>Концепт устройства. Серийная плата и корпус в разработке.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ВКЛАДКА 2: КАК РАБОТАЕТ -->
+<section class="tab-panel" id="panel-how" role="tabpanel" aria-labelledby="tab-how">
+  <div class="wrap">
+    <div class="fly" style="--i:0">
+      <span class="eyebrow">Архитектура комплекса</span>
+      <h2>Как это работает</h2>
+      <p class="lead">Четыре шага от нажатия кнопки или фиксации падения до сообщения родным.</p>
+    </div>
+    <ol class="steps">
+      <li class="fly" style="--i:1">
+        <div>
+          <div class="step-head">
+            <span class="node" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="4" width="14" height="24" rx="6"/><circle cx="16" cy="19" r="3.2"/><path d="M13 10h6"/></svg></span>
+            <span class="step-num" aria-hidden="true"></span>
+          </div>
+          <h3>Кулон</h3>
+          <p>Пожилой человек нажимает кнопку SOS, либо кулон автоматически фиксирует падение.</p>
+        </div>
+        <div class="tags"><span class="tag tag-sim">падение: проверено в эмуляции</span></div>
+      </li>
+      <li class="fly" style="--i:2">
+        <div>
+          <div class="step-head">
+            <span class="node" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="16" cy="22" r="2.2" fill="currentColor" stroke="none"/><path d="M10.5 17.5a7.8 7.8 0 0 1 11 0"/><path d="M6.5 13.5a13.5 13.5 0 0 1 19 0"/></svg></span>
+            <span class="step-num" aria-hidden="true"></span>
+          </div>
+          <h3>Радиоканал LoRa</h3>
+          <p>Сигнал идёт по радио до домашнего шлюза, без SIM-карты и зависимости от сотовой вышки.</p>
+        </div>
+        <div class="tags"><span class="tag tag-done">работает на двух платах</span><span class="tag tag-plan">меш-сеть: в планах</span></div>
+      </li>
+      <li class="fly" style="--i:3">
+        <div>
+          <div class="step-head">
+            <span class="node" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="18" height="20" rx="4"/><path d="M12 26v3M20 26v3"/><circle cx="12.5" cy="13" r="1.4" fill="currentColor" stroke="none"/><circle cx="19.5" cy="13" r="1.4" fill="currentColor" stroke="none"/></svg></span>
+            <span class="step-num" aria-hidden="true"></span>
+          </div>
+          <h3>Домашний шлюз</h3>
+          <p>Включается в розетку, подтверждает приём сигнала (ACK) и выходит в интернет через Wi-Fi.</p>
+        </div>
+        <div class="tags"><span class="tag tag-sim">ACK и повтор: проверено в эмуляции</span></div>
+      </li>
+      <li class="fly" style="--i:4">
+        <div>
+          <div class="step-head">
+            <span class="node" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5A3.5 3.5 0 0 1 8.5 5h15A3.5 3.5 0 0 1 27 8.5v9a3.5 3.5 0 0 1-3.5 3.5H15l-6 5v-5H8.5A3.5 3.5 0 0 1 5 17.5z"/></svg></span>
+            <span class="step-num" aria-hidden="true"></span>
+          </div>
+          <h3>Уведомление близким</h3>
+          <p>Родные мгновенно получают тревожное сообщение в мессенджере.</p>
+        </div>
+        <div class="tags"><span class="tag tag-plan">интеграция с MAX: в планах</span></div>
+      </li>
+    </ol>
+
+    <div class="demo-sim fly" style="--i:5" role="region" aria-label="Симуляция прохождения тревожного сигнала">
+      <div>
+        <div class="demo-sim-title">Проверка логики протокола (как в эмуляции)</div>
+        <div class="sim-flow" aria-hidden="true">
+          <span class="sim-node" id="sim-n-pendant">Кулон</span>
+          <span class="sim-link" id="sim-l1"></span>
+          <span class="sim-node" id="sim-n-gateway">Шлюз</span>
+          <span class="sim-link" id="sim-l2"></span>
+          <span class="sim-node" id="sim-n-family">Родные</span>
+        </div>
+        <div class="demo-sim-log" id="sim-log" role="status" aria-live="polite">Нажмите кнопку, чтобы проследить путь пакета SOS → ACK → уведомление.</div>
+      </div>
+      <div class="demo-sim-btns">
+        <button type="button" class="btn-sim" data-sim="sos">Нажать SOS</button>
+        <button type="button" class="btn-sim" data-sim="fall">Симуляция падения</button>
+        <button type="button" class="btn-sim" data-sim="retry">Потеря пакета + повтор</button>
+      </div>
+    </div>
+
+    <p class="note fly" style="--i:6">Кулон не измеряет пульс и давление. Его задача одна — вовремя сообщить близким, что нужна помощь.</p>
+  </div>
+</section>
+
+<!-- ВКЛАДКА 3: КОМУ ПОДХОДИТ -->
+<section class="tab-panel" id="panel-for-whom" role="tabpanel" aria-labelledby="tab-for-whom">
+  <div class="wrap">
+    <div class="fly" style="--i:0">
+      <span class="eyebrow">Сценарии применения</span>
+      <h2>Кому подходит</h2>
+      <p class="lead">Три основных сценария, где радиоканал LoRa решает проблему связи и ежемесячных трат.</p>
+    </div>
+    <ul class="scen">
+      <li class="fly" style="--i:1">
+        <span class="scen-badge">Квартира в городе</span>
+        <h3>Семьи с пожилыми родителями</h3>
+        <p>Родитель живёт один в квартире. Нажал кнопку или упал — сообщение уходит родным, даже если они на работе или в другом городе.</p>
+      </li>
+      <li class="fly" style="--i:2">
+        <span class="scen-badge">Загородный дом</span>
+        <h3>Дача, СНТ, пригород</h3>
+        <p>Мобильная связь слабая или пропадает, а SIM-карта в кулоне не нужна: он связывается со шлюзом по радио. Шлюзу нужен домашний интернет.</p>
+      </li>
+      <li class="fly" style="--i:3">
+        <span class="scen-badge">B2B и социальный сектор</span>
+        <h3>Частные пансионаты и патронаж</h3>
+        <p>Один шлюз принимает сигналы от нескольких кулонов на объекте. Для первых пилотов ищем заинтересованные площадки.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ВКЛАДКА 4: СРАВНЕНИЕ -->
+<section class="tab-panel" id="panel-compare" role="tabpanel" aria-labelledby="tab-compare">
+  <div class="wrap">
+    <div class="fly" style="--i:0">
+      <span class="eyebrow">Рынок и аналоги</span>
+      <h2>Чем «Рядом» отличается</h2>
+      <p class="lead">Обычные кнопки слышны только в доме. SIM-трекеры работают вне дома, но требуют тариф каждый месяц. «Рядом» совмещает сильные стороны обоих.</p>
+    </div>
+    <div class="tablewrap fly" style="--i:1" role="region" aria-label="Сравнение с аналогами">
+      <table>
+        <thead>
+          <tr><th scope="col">Критерий</th><th scope="col">Обычная кнопка вызова</th><th scope="col">SIM-трекер или часы</th><th scope="col" class="us">Рядом</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Сообщение родным вне дома</th>
+            <td data-label="Обычная кнопка"><span class="no">нет</span><span class="cell-note">звук только на приёмнике в доме</span></td>
+            <td data-label="SIM-трекер"><span class="yes">да</span></td>
+            <td class="us" data-label="Рядом"><span class="yes">да</span></td>
+          </tr>
+          <tr>
+            <th scope="row">SIM-карта и тариф</th>
+            <td data-label="Обычная кнопка"><span class="yes">не нужны</span></td>
+            <td data-label="SIM-трекер"><span class="no">нужны</span></td>
+            <td class="us" data-label="Рядом"><span class="yes">не нужны</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Ежемесячные платежи</th>
+            <td data-label="Обычная кнопка"><span class="yes">нет</span></td>
+            <td data-label="SIM-трекер"><span class="no">каждый месяц</span></td>
+            <td class="us" data-label="Рядом"><span class="yes">0 ₽</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Автоопределение падения</th>
+            <td data-label="Обычная кнопка"><span class="no">нет</span></td>
+            <td data-label="SIM-трекер">зависит от модели</td>
+            <td class="us" data-label="Рядом"><span class="yes">да</span><span class="cell-note">проверено в эмуляции</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Цена комплекта</th>
+            <td data-label="Обычная кнопка">около 1 500 ₽</td>
+            <td data-label="SIM-трекер">4 500–6 000 ₽</td>
+            <td class="us" data-label="Рядом"><b>~3 500 ₽</b><span class="cell-note">целевой ориентир</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="src fly" style="--i:2">Сравнение трёх устройств по данным карточек Ozon и Wildberries на ноябрь 2026: Kiant WE57, СмартСтраж GSM-HELP D1, TrakFon TP-28. У «Рядом» цена целевая, серийного изделия ещё нет.</p>
+  </div>
+</section>
+
+<!-- ВКЛАДКА 5: СТАТУС -->
+<section class="tab-panel" id="panel-status" role="tabpanel" aria-labelledby="tab-status">
+  <div class="wrap">
+    <div class="fly" style="--i:0">
+      <span class="eyebrow">Прогресс разработки</span>
+      <h2>Что готово и что впереди</h2>
+      <p class="lead">Это ранний прототип. Ниже — только подтверждённый задел и конкретный план работ.</p>
+    </div>
+    <div class="cols">
+      <div class="status-card fly" style="--i:1">
+        <h3>Уже сделано</h3>
+        <ul class="list done">
+          <li>Опрос 19 взрослых детей пожилых родителей</li>
+          <li>Анализ поискового спроса по Москве и области</li>
+          <li>Логика кулона и шлюза проверена в эмуляции<small>подтверждение доставки (ACK), повторная отправка, фиксация падения</small></li>
+          <li>Радиообмен кулон–шлюз на двух платах Heltec LoRa 32 V3</li>
+        </ul>
+      </div>
+      <div class="status-card fly" style="--i:2">
+        <h3>В планах на 2027 год</h3>
+        <ul class="list plan">
+          <li>Собственная плата и эргономичный корпус кулона</li>
+          <li>Полевые тесты дальности и меш-сеть LoRa</li>
+          <li>Тестовая партия: 20–30 комплектов</li>
+          <li>Пилоты с семьями, СНТ и пансионатами</li>
+          <li>Подключение мессенджера MAX</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ВКЛАДКА 6: ЗАЯВКА И КОНТАКТЫ -->
+<section class="tab-panel" id="panel-contacts" role="tabpanel" aria-labelledby="tab-contacts">
+  <div class="wrap">
+    <div class="fly" style="--i:0">
+      <span class="eyebrow">Запрос и контакты</span>
+      <h2>Что нам нужно и как связаться</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="info-card fly" style="--i:1">
+        <p class="lead" style="margin-top:0;font-weight:750;color:var(--ink)">Мы ищем:</p>
+        <ul class="seek">
+          <li><b>Пилотные площадки:</b> частные пансионаты и садовые товарищества (СНТ).</li>
+          <li><b>Наставников по hardware:</b> специалистов, которые помогут довести плату и корпус до серии.</li>
+          <li><b>Партнёров</b> для выпуска первой опытной партии.</li>
+        </ul>
+        <div class="links-box">
+          <ul class="links" id="links" aria-label="Контакты команды"></ul>
+        </div>
+      </div>
+      <form id="request" class="fly" style="--i:2" novalidate>
+        <label>Как к вам обращаться
+          <input name="name" autocomplete="name" required placeholder="Иван Петров">
+        </label>
+        <label>E-mail или Telegram для ответа
+          <input name="contact" autocomplete="email" inputmode="email" autocapitalize="off" required placeholder="name@mail.ru или @username">
+        </label>
+        <label>Кто вы
+          <select name="role">
+            <option>Семья пожилого человека</option>
+            <option>Пансионат или патронажная служба</option>
+            <option>Дача или СНТ</option>
+            <option>Партнёр или наставник</option>
+            <option>Другое</option>
+          </select>
+        </label>
+        <label>Что хотите сделать
+          <textarea name="msg" placeholder="Например: хотим протестировать пилотную партию в пансионате"></textarea>
+          <span class="hint">Это заявка на пилот или предзаказ без оплаты. Продаж пока нет.</span>
+        </label>
+        <button class="btn btn-main" type="submit">Отправить заявку</button>
+        <p class="status" id="status-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>Проект «Рядом» на стадии прототипа. Изображение на странице — концепт устройства.</p>
+    <p>Мессенджер MAX, меш-сеть, собственная плата и корпус в разработке.</p>
+  </div>
+</footer>
+
+<noscript>
+  <style>.tab-panel{display:block!important}.tablist-scroller{display:none}</style>
+</noscript>
+
+</body>
+</html>
